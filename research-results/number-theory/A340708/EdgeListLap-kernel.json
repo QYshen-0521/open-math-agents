@@ -1,0 +1,10 @@
+{
+  "module": "EdgeListLap",
+  "sha256": "15223ceff165a00c18606bf8878c17b35d255157d9589e44eee7cb6dd23dac95",
+  "exit_code": 0,
+  "axioms": [
+    "'OMA.S_oeis_a340708.Tree.map_lap_eq_edgeListGraph_lapMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.edgeListGraph_sum_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.edgeListGraph_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

@@ -1,0 +1,4 @@
+19 connected labelled graphs 1329249600 peak denominator 22233
+(tree count, largest reduced denominator): labelled multiplicity [((22233, 22233), 3628800), ((22275, 495), 302400), ((22400, 2800), 907200), ((22528, 176), 226800), ((22720, 2840), 453600)]
+20 connected labelled graphs 66462480 peak denominator 38674
+(tree count, largest reduced denominator): labelled multiplicity [((40500, 20), 15120), ((40960, 20), 11340)]

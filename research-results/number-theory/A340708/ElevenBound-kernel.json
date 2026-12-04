@@ -1,0 +1,9 @@
+{
+  "module": "ElevenBound",
+  "sha256": "36bd91703b45cc8a8cacd1ef6759fe5789a39b05cac5de3c81a67edabf61c2b3",
+  "exit_code": 0,
+  "axioms": [
+    "'OMA.S_oeis_a340708.Tree.scan_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.upper_through_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

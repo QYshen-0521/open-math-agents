@@ -1,0 +1,6 @@
+triangles, completions (not isomorphism classes), peak T
+2 38 39424
+3 88 38674
+4 269 38088
+above cutoff: (triangles, incidence columns, T, inverse denominator), count
+violations of stronger cutoff: 0

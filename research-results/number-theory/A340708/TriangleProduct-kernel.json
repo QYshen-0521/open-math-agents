@@ -1,0 +1,9 @@
+{
+  "module": "TriangleProduct",
+  "sha256": "41a48338b8284181a27367c5e7fc85bf23a9cebb57477aaba8916b82f0ba9770",
+  "exit_code": 0,
+  "axioms": [
+    "'TriangleSpectrum.resistor_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TriangleSpectrum.of_three_moments' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "module": "ThirteenBound",
+  "sha256": "e0cb8ca1e65b7a68369f7f5d43e8d1f0ebac069c6e324c61d69c925043500fdf",
+  "exit_code": 0,
+  "axioms": [
+    "'OMA.S_oeis_a340708.Tree.Part13.bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.upper_through_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.upper_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

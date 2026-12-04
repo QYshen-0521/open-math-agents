@@ -1,0 +1,10 @@
+{
+  "module": "TwelveBound",
+  "sha256": "be1e0b3706adf7caa40447c036d779899998e275d8f7742527670f116eee2dd3",
+  "exit_code": 0,
+  "axioms": [
+    "'OMA.S_oeis_a340708.Tree.Part12.bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.upper_through_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.upper_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

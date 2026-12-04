@@ -1,0 +1,8 @@
+{
+  "module": "Partition12Rows3Split",
+  "sha256": "4eb2106d980b7094d08083b86ad8d28b41fe60abbaecdc98cc7c2263bb4ebf57",
+  "exit_code": 0,
+  "axioms": [
+    "'OMA.S_oeis_a340708.Tree.Part12.bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

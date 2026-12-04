@@ -1,0 +1,9 @@
+{
+  "module": "NineEdgeLists",
+  "sha256": "88f478254b612a59f5705a6abcf48f3f1b1bc2d285d50af2f66b2eea2767ec31",
+  "exit_code": 0,
+  "axioms": [
+    "'OMA.S_oeis_a340708.Tree.nine_vertices_nineteen_edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.nine_vertices_twenty_edges' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

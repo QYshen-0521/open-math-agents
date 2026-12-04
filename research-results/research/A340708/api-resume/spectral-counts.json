@@ -1,0 +1,93 @@
+[
+  {
+    "edges": 19,
+    "order": 7,
+    "degree_lists": 2,
+    "pruned": 2,
+    "remaining": 0
+  },
+  {
+    "edges": 19,
+    "order": 8,
+    "degree_lists": 29,
+    "pruned": 29,
+    "remaining": 0
+  },
+  {
+    "edges": 19,
+    "order": 9,
+    "degree_lists": 35,
+    "pruned": 35,
+    "remaining": 0
+  },
+  {
+    "edges": 19,
+    "order": 10,
+    "degree_lists": 20,
+    "pruned": 8,
+    "remaining": 12
+  },
+  {
+    "edges": 19,
+    "order": 11,
+    "degree_lists": 7,
+    "pruned": 0,
+    "remaining": 7
+  },
+  {
+    "edges": 19,
+    "order": 12,
+    "degree_lists": 2,
+    "pruned": 0,
+    "remaining": 2
+  },
+  {
+    "edges": 20,
+    "order": 7,
+    "degree_lists": 1,
+    "pruned": 1,
+    "remaining": 0
+  },
+  {
+    "edges": 20,
+    "order": 8,
+    "degree_lists": 28,
+    "pruned": 28,
+    "remaining": 0
+  },
+  {
+    "edges": 20,
+    "order": 9,
+    "degree_lists": 50,
+    "pruned": 50,
+    "remaining": 0
+  },
+  {
+    "edges": 20,
+    "order": 10,
+    "degree_lists": 35,
+    "pruned": 26,
+    "remaining": 9
+  },
+  {
+    "edges": 20,
+    "order": 11,
+    "degree_lists": 15,
+    "pruned": 3,
+    "remaining": 12
+  },
+  {
+    "edges": 20,
+    "order": 12,
+    "degree_lists": 5,
+    "pruned": 0,
+    "remaining": 5
+  },
+  {
+    "edges": 20,
+    "order": 13,
+    "degree_lists": 1,
+    "pruned": 0,
+    "remaining": 1
+  }
+]

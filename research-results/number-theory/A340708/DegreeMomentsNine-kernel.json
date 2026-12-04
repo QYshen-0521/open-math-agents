@@ -1,0 +1,10 @@
+{
+  "module": "DegreeMomentsNine",
+  "sha256": "545963aa6c7e46f5743ce26c5a0290465becfc8c2f8c52f4307b082f5b998f7d",
+  "exit_code": 0,
+  "axioms": [
+    "'NineSpectrum.int_degree_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NineSpectrum.degree_sq_lower_38' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NineSpectrum.degree_sq_lower_40' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

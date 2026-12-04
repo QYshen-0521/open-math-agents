@@ -1,0 +1,9 @@
+{
+  "module": "LapMoments",
+  "sha256": "e4e76afc4bf3056d5e9b0eec309d35e68bc57889e3198ab6aee2057b32977b9c",
+  "exit_code": 0,
+  "axioms": [
+    "'NineSpectrum.lap_eigenvalue_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NineSpectrum.lap_eigenvalue_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

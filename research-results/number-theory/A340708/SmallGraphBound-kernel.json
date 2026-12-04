@@ -1,0 +1,12 @@
+{
+  "module": "SmallGraphBound",
+  "sha256": "5c66d5e107f0893a3ad8df7c8d473c66423c3a692f23916465f6b9abbabcbb84",
+  "exit_code": 0,
+  "axioms": [
+    "'NineSpectrum.adjugate_trace_amgm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NineSpectrum.seven_graph_bound_38' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NineSpectrum.seven_graph_bound_40' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NineSpectrum.eight_graph_bound_38' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NineSpectrum.eight_graph_bound_40' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

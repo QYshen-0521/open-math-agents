@@ -1,0 +1,9 @@
+{
+  "module": "SpectralNine",
+  "sha256": "9ec917505046fd053c7484e86d8fa0e5235fda8093cb9d1b6b76672b555b683c",
+  "exit_code": 0,
+  "axioms": [
+    "'NineSpectrum.spectral38' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NineSpectrum.spectral40' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

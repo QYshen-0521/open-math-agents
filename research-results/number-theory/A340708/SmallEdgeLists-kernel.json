@@ -1,0 +1,11 @@
+{
+  "module": "SmallEdgeLists",
+  "sha256": "55c1f07b53d1a6e93b93e80da2f92690039bbf71587772245e027af69c495dfa",
+  "exit_code": 0,
+  "axioms": [
+    "'OMA.S_oeis_a340708.Tree.seven_vertices_nineteen_edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.seven_vertices_twenty_edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.eight_vertices_nineteen_edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.S_oeis_a340708.Tree.eight_vertices_twenty_edges' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
