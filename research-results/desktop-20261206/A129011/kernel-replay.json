@@ -1,0 +1,8 @@
+{
+  "source": "9b24768efa650da4b0289dfd208c953094f498f2ac13d31242c2f1b2ad5e83be",
+  "olean": "5e6590304f5d0f04d0dbdb01a2bb0622fa315b9ff11266a68f7be57d531b2818",
+  "resources": "seconds=137.68 rss_kib=12078288 exit=0",
+  "entry": "import LeanChecker",
+  "command": "lean --run Check.lean FastChurchhouse",
+  "scope": "Replays FastChurchhouse against the imported environment."
+}

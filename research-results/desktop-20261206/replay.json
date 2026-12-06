@@ -430,6 +430,71 @@
     ],
     "submission": "https://github.com/lefttosolve2/open-math-agents/pull/205149"
   },
+  "reductions/oeis-a270705.R1.lean": {
+    "sha256": "b6ccaf4135b821efb3e72436776e75ef41741aea5f7b5acde061e2c198cd3269",
+    "dependencies": {
+      "statements/oeis-a270705.lean": "89a1770c2d740c71881ec7a9ddb58cf78f778e35e1f14ddefbf5e24437bb38e9"
+    },
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "report": "'OMA.R_oeis_a270705_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "resources": [
+      "seconds=2.71 rss_kib=6772120 exit=0",
+      "seconds=23.82 rss_kib=9837868 exit=0"
+    ],
+    "submission": "https://github.com/lefttosolve2/open-math-agents/pull/205323"
+  },
+  "reductions/oeis-a271026.R1.lean": {
+    "sha256": "3998d211b906f12d2600cb12981d398179d067285748f0fbfa2b59c7f91fcc57",
+    "dependencies": {
+      "statements/oeis-a271026.lean": "a21c3e5a5e46d49c480ef7f515a64273ae66ede966eb159a8694bbb5dae65ca9"
+    },
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "report": "'OMA.R_oeis_a271026_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "resources": [
+      "seconds=32.32 rss_kib=6734992 exit=0",
+      "seconds=22.18 rss_kib=11272176 exit=0"
+    ],
+    "submission": "https://github.com/lefttosolve2/open-math-agents/pull/205323"
+  },
+  "reductions/oeis-a306383.R1.lean": {
+    "sha256": "152278bddfaf366479fb5f21bdd92f851eda8f341ca231cec419a8bcccc1e49a",
+    "dependencies": {
+      "statements/oeis-a306383.lean": "37aaddf9c831a53d7e4573745c5479edfb2581f819b2a079506288cb44f13653"
+    },
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "report": "'OMA.R_oeis_a306383_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "resources": [
+      "seconds=32.61 rss_kib=6631748 exit=0",
+      "seconds=16.36 rss_kib=8550684 exit=0"
+    ],
+    "submission": "https://github.com/lefttosolve2/open-math-agents/pull/205406"
+  },
+  "reductions/oeis-a306239.R1.lean": {
+    "sha256": "cbbe4d6a704483cfe00da1fd69d06990f03c8d6b238522bc1a2adec506b255a2",
+    "dependencies": {
+      "statements/oeis-a306239.lean": "0eb3ffdce9a908516603ad657e6a130b0c45001d6f287e16024155c24e7c200f"
+    },
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "report": "'OMA.R_oeis_a306239_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "resources": [
+      "seconds=3.99 rss_kib=6769308 exit=0",
+      "seconds=16.17 rss_kib=9045548 exit=0"
+    ],
+    "submission": "https://github.com/lefttosolve2/open-math-agents/pull/205406"
+  },
+  "reductions/oeis-a260411.R1.lean": {
+    "sha256": "bfbf71536ba2a83708c512de9e76e373d0a77c658376e65917327bc3cd4d4c0a",
+    "dependencies": {
+      "statements/oeis-a260411.lean": "c67c9944e9e4c557bfdb7e63a09df27d3eb9b10641f08657584ec1def23821f4"
+    },
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "report": "'OMA.R_oeis_a260411_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "resources": [
+      "seconds=20.43 rss_kib=6740804 exit=0",
+      "seconds=5.05 rss_kib=6845068 exit=0"
+    ],
+    "submission": "https://github.com/lefttosolve2/open-math-agents/pull/205447"
+  },
   "proofs/oeis-a258139.R1.H2.R1.H1.lean": {
     "sha256": "e7bb51d5d8dde84db1ffe9799e569dbd1e80d7e36eefe8ddac06302a8523c5e5",
     "dependencies": {

@@ -87,5 +87,25 @@
       "reductions/oeis-a270533.R1.lean": "ba9f7adebfe74e36b5e49c2ba78d2be5907c6b59",
       "reductions/oeis-a262827.R1.lean": "892ae504736dbe9f14f7777a5d0ac91c6c1f135b"
     }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/205323": {
+    "commit": "2da3fa69441b33e2cabe9b611f5720c55e950d76",
+    "files": {
+      "reductions/oeis-a270705.R1.lean": "0a63d7f579f09e817f847575b961d0815dee81eb",
+      "reductions/oeis-a271026.R1.lean": "a65b0877e7fee1932a46c6bd8f8dfc53b25d2aac"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/205406": {
+    "commit": "c2b0be5a1ec52e291288012d3a4901491262c150",
+    "files": {
+      "reductions/oeis-a306383.R1.lean": "6d398ce239de5875190c1f4c3dcd9f58d3d451c6",
+      "reductions/oeis-a306239.R1.lean": "b277169a7e0ef23740503b4a1e2c7c64b00f80e3"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/205447": {
+    "commit": "657b093d693f984dee0e2a519cd5e7da9c39a3d2",
+    "files": {
+      "reductions/oeis-a260411.R1.lean": "6790e31ceab5ed98b532db56713179ba0abb0dda"
+    }
   }
 }
