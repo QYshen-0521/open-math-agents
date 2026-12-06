@@ -61,5 +61,18 @@
       "proofs/oeis-a260121.R1.H1.lean": "f46fc2d5b39203f484943622259e68247e3cdcc5",
       "proofs/oeis-a259764.R1.H1.lean": "c5b4f9db5f8ce8fc21f3e389b56dee083337c017"
     }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/204545": {
+    "commit": "bc8b530e480c197351e1c24517a771a874d7647b",
+    "files": {
+      "reductions/oeis-a241927.R1.lean": "56cf3f80410c07d5f9618d3b5ec87d34485c88c7",
+      "reductions/oeis-a076445.R3.lean": "8fe8a25f958d8b5bcb6ace0c303333bdd091d9ef"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/204647": {
+    "commit": "68ac6c545c4f7eddb7da1813247541f062b9844e",
+    "files": {
+      "reductions/mo-515117.R2.lean": "de85f9a6168a182ee30ec28e412266c3b00691a9"
+    }
   }
 }
