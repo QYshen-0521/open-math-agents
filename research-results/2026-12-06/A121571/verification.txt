@@ -1,0 +1,24 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+906b4772f33192c56ec55751e82686965a0f22f1dc46c8dc56c8897550072cda  OMAStatements/S_oeis_a121571.lean
+seconds=18.38 rss_kib=6656124 exit=0
+4ec97ec58105fcace27e1ecb040e4cd21d16c68a3f2967f5bc6619d29b039e21  OMAReductions/R_oeis_a121571_R1.lean
+seconds=3.70 rss_kib=6768588 exit=0
+54ad601baa8288c2d555e2085f053f7cad43b56c49864308d07f35b7d519bd4d  OMAReductions/R_oeis_a121571_R1_H3_R1.lean
+seconds=4.44 rss_kib=6793744 exit=0
+267b468cf5c046b2296f5746c646c841d6bd750c5ffdffaeaad90cdce8ddd375  A121571/Quotient.lean
+seconds=4.45 rss_kib=6827020 exit=0
+3fea446a3c7847fd1de2d43631408946b2660df4e454ac10eaef4ecc6a0388fb  A121571/BitRows.lean
+seconds=52.10 rss_kib=12619128 exit=0
+6f4ae055cd663e435836047899ab14a296f66f881b0fa2ad17f32a2d2b6d27ce  A121571/H4Rows.lean
+'DistinctFourth.max_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctFourth.h4_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=5.46 rss_kib=6849108 exit=0
+3e3cd0f4eb6bc75cd38569d626ff0a2bafb6dc057d9e01730633b907c6a342e6  A121571/Pilot145.lean
+'DistinctFourth.prefix145_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=57.98 rss_kib=12631052 exit=0
+7bf9b5fbc3e0f53f40c44bb285c89bf5b82c514432fa487f3327ed6be2d8c9dd  A121571/H4Packed.lean
+'DistinctFourth.mask_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=4.11 rss_kib=6779072 exit=0
+154642a1d020d6260a5622976c8f5327060031694e6683507e32364a0b24d08c  A121571/H4Exact.lean
+'DistinctFourth.h4_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=4.54 rss_kib=6785584 exit=0

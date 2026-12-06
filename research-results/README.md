@@ -1,3 +1,9 @@
+# Research progress
+
+[6 December 2026: A121571 and A241927](2026-12-06/README.md)
+
+## Archive from 4 December 2026
+
 # Partial results for OEIS A241927 and A340708
 
 Both original Lean goals remain open in this archive. Each top-level Lean file

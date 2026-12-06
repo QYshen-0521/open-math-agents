@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+a7a9dd60218c10ea249fbe58ecd661b0827ed211c2beb2495a625a8eb6597a0b  OMAStatements/S_oeis_a241927.lean
+seconds=4.53 rss_kib=6768424 exit=0
+a1091837fe64ae36049c6e99c6ee911fd8596932143b22640ead7853b5ea034b  A241927/Progressions.lean
+'FDProgressions.progression_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FDProgressions.fd_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FDProgressions.even_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FDProgressions.exact_three_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=5.51 rss_kib=6794440 exit=0
+7a5bf7ca8ba1f449613cda07c979d73ac91d360c157cdd62de701e02b7f16b44  A241927/Forced.lean
+'FDProgressions.forced_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FDProgressions.forced_in_even_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=3.61 rss_kib=6788924 exit=0
