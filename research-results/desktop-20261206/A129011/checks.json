@@ -1,0 +1,48 @@
+{
+  "original": {
+    "user": "AlexZander-666",
+    "pr": 185820,
+    "sha": "1bcb9affc447e90299bdb755705db1199e83a8ad",
+    "source": {
+      "statements/oeis-a129011.lean": [
+        "OMAStatements/S_oeis_a129011",
+        "501b5e8ab9fb42c9b70a410279bc102477c8c6c1272bae038c4b9feffe1150fa"
+      ],
+      "reductions/oeis-a129011.R1.lean": [
+        "OMAReductions/R_oeis_a129011_R1",
+        "7ececb123cf7a5d3db7ef7cd8b075e1c4b95c2e0a5c81cb08e457b3b13221935"
+      ],
+      "proofs/oeis-a129011.R1.H1.lean": [
+        "Sibling",
+        "ce337ce7f9c179c66b67633352f18bf2c52c5afecd3693fb581c3fa0d12d2fb1"
+      ]
+    },
+    "resources": {
+      "statements/oeis-a129011.lean": "seconds=7.89 rss_kib=6701924 exit=0",
+      "reductions/oeis-a129011.R1.lean": "seconds=188.28 rss_kib=10518936 exit=0",
+      "proofs/oeis-a129011.R1.H1.lean": "seconds=1354.96 rss_kib=6963520 exit=0"
+    },
+    "axioms": [
+      "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_oeis_a129011_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "originalAssembly": [
+    "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "501b5e8ab9fb42c9b70a410279bc102477c8c6c1272bae038c4b9feffe1150fa  statements/oeis-a129011.lean",
+    "7ececb123cf7a5d3db7ef7cd8b075e1c4b95c2e0a5c81cb08e457b3b13221935  reductions/oeis-a129011.R1.lean",
+    "ce337ce7f9c179c66b67633352f18bf2c52c5afecd3693fb581c3fa0d12d2fb1  proofs/oeis-a129011.R1.H1.lean",
+    "db69bafac8b854beac48ff7ba253ffa09d3d013aabd64348c5eb08bb1dcd585f  Step.lean",
+    "1fb775e24c18124da09ce164f85236eb5c082a073ba4bfe88facecc2fad9e031  Assembly.lean",
+    "'OMA.churchMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Churchhouse.all_positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "seconds=45.25 rss_kib=7243916 exit=0"
+  ],
+  "standalone": [
+    "9b24768efa650da4b0289dfd208c953094f498f2ac13d31242c2f1b2ad5e83be  FastChurchhouse.lean",
+    "'Churchhouse.all_positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "seconds=247.99 rss_kib=11210736 exit=0"
+  ],
+  "command": "lake env lean -j1 FastChurchhouse.lean",
+  "environment": "Lean 4.33.1 with mathlib pinned by lefttosolve2/open-math-agents"
+}

@@ -1,0 +1,7 @@
+primes=132, pages=346121, last_length=3004, counts_needed=2768968
+dense_updates=3243846012, after dropping k>i and n<w//B: 1801074689
+payload for one dense table (bytes)=12759404544
+synthetic 4096 shifts in 1.07s, projected hours for 1801074689 shifts: 130.69
+This projection excludes indexing, intermediate storage, page counting and proof overhead.
+The benchmark uses one uniform row and has no OR with an existing destination.
+The projection is neither a runtime bound nor a timing of the full recurrence.

@@ -1,0 +1,65 @@
+{
+  "https://github.com/lefttosolve2/open-math-agents/pull/203664": {
+    "commit": "1cc0662c564aab4a6450dcb2a748b2ffc6c45698",
+    "files": {
+      "reductions/oeis-a383579.R1.lean": "ea8f97df2b25895645bfc1ff4f17c8ddf03db55e",
+      "reductions/oeis-a303389.R1.H2.R1.H1.R1.lean": "f9497ef5373a2b75350559760c36d70b97571737"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/203812": {
+    "commit": "c84c74b1223d63ed8e55f01cedeaa918f2b1053c",
+    "files": {
+      "statements/mo-311641.lean": "fa93cb79bdc47db7bf6988cb5e55e773b4d14374",
+      "reductions/mo-146359.R1.lean": "a09c19fbc9da36287546959bc59e18c419af335c"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/203873": {
+    "commit": "c7d0d489bcd3585db84b149209bfa5715a814559",
+    "files": {
+      "proofs/oeis-a303389.R1.H2.R1.H1.lean": "1266d1794a9aedfcda9fd1be4e63906bf3385cca",
+      "proofs/oeis-a308566.R1.H2.R1.H1.lean": "35944946074dcede27f7ce945e883635748b131e"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/203930": {
+    "commit": "89f803ec7793713c08e5bfbbec6929d0c54cc64b",
+    "files": {
+      "statements/mo-495426.lean": "a034632e0e9f0087bca6a4a910b9df7134348cec",
+      "proofs/oeis-a141345.R1.H1.R1.H1.lean": "a51b3ef2d81de32973bfd94d9b0c85fae2af2e47",
+      "proofs/oeis-a258139.R1.H1.R1.H1.lean": "d55895443435242b48c6c8eb23268552cfd1e32f",
+      "proofs/oeis-a258140.R1.H1.R1.H1.lean": "82b29d83620638c620156e3389e2f6c1c8e0ace3"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/203997": {
+    "commit": "e5cdc9a16abf86e6f485d8c74c2a3c5a6d57edc5",
+    "files": {
+      "proofs/oeis-a178253.R1.H1.R1.H1.lean": "814decee25e52ccaf5933de49f2f54299235d9f3",
+      "statements/mo-306699.lean": "dceaf3f6ad154473e523ef7250545b891c583124"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/204080": {
+    "commit": "a019dcd4ee72f117c71c907676ae9e57ab925929",
+    "files": {
+      "proofs/oeis-a129011.R1.H2.lean": "8f91b49634ac0eaec7d131f397d73334bf224b4e"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/204225": {
+    "commit": "3086d14fd39de3cbba54cd3575aff77df60e4427",
+    "files": {
+      "reductions/oeis-a178253.R1.H1.R1.H2.R1.lean": "b94b1ff7daf384d92832516ecc4e004b88d800cb",
+      "proofs/oeis-a321766.R1.H1.lean": "e2b88183f742d895a4f56d7e91e84e1a20b63be0",
+      "proofs/oeis-a018890.R1.H1.lean": "a8e59f74787004e446214248ae946162e8c87de4",
+      "proofs/oeis-a282349.R1.H2.R1.H1.lean": "5fd457d4ed74066c2b7a5090809a259d703ae316",
+      "proofs/oeis-a263171.R1.H1.lean": "78777b870c239579c6d57a7f6c16874f56b96406",
+      "proofs/oeis-a365020.R1.H1.R1.H1.lean": "764e7b27e12a2a96b70f1f44cbf2ad48790d0ac8"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/204342": {
+    "commit": "703ce4e2ec01ca454a288c02cd4935975fe4b584",
+    "files": {
+      "proofs/oeis-a360822.R1.H2.R1.H1.lean": "26928aa7090286cc2f5d102a598cf0612dd92ff6",
+      "proofs/oeis-a185145.R1.H2.R1.H1.lean": "5ab2ed22280cdfd4be26ea3e0633a534a6a778cd",
+      "proofs/oeis-a260121.R1.H1.lean": "f46fc2d5b39203f484943622259e68247e3cdcc5",
+      "proofs/oeis-a259764.R1.H1.lean": "c5b4f9db5f8ce8fc21f3e389b56dee083337c017"
+    }
+  }
+}
