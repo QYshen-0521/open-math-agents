@@ -74,5 +74,18 @@
     "files": {
       "reductions/mo-515117.R2.lean": "de85f9a6168a182ee30ec28e412266c3b00691a9"
     }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/204841": {
+    "commit": "2aa08c8b508f0cb4dff2c877eeb29be0aa5fd0dc",
+    "files": {
+      "reductions/oeis-a273134.R1.lean": "ef0da38bda72129109fc04b9dc1e06a46f1df47d"
+    }
+  },
+  "https://github.com/lefttosolve2/open-math-agents/pull/205149": {
+    "commit": "449c1954b0cf84b22562fe8b554b5bdff1ee5244",
+    "files": {
+      "reductions/oeis-a270533.R1.lean": "ba9f7adebfe74e36b5e49c2ba78d2be5907c6b59",
+      "reductions/oeis-a262827.R1.lean": "892ae504736dbe9f14f7777a5d0ac91c6c1f135b"
+    }
   }
 }
