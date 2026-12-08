@@ -15,7 +15,7 @@ decision result left is the classical algorithm for a single quadratic
 equation in positive integers, applied to each choice of row forms
 (translate natural variables by one). See F. Grunewald and D. Segal,
 "On the integer solutions of quadratic equations", J. reine angew. Math.
-569 (2004), 13–45, https://ora.ox.ac.uk/objects/uuid:3b286f93c-7ace-4de8-9606-e3f65a93dfdd.
+569 (2004), 13–45, https://doi.org/10.1515/crll.2004.023.
 -/
 namespace OMA.R_mo_156457_R1
 open OMA.S_mo_156457
