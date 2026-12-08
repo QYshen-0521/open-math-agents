@@ -1,0 +1,48 @@
+{
+  "when": "2026-12-08T12:06:58+08:00",
+  "pr": "https://github.com/lefttosolve2/open-math-agents/pull/225935",
+  "state": "open",
+  "head": "2efa77af4c04e6ee551aee749424f97296c5effc",
+  "actualPrFiles": {
+    "statements/mo-90325.lean": "8cfd7d04bcb5525eff75271236258da24efa7098",
+    "proofs/mo-90325.lean": "802d37f792d4a07771f4126c41139b3864dd9b19"
+  },
+  "upstreamFileEvidence": "unchanged upstream head and count; initial file list previously verified on the actual pull files endpoint",
+  "forkHead": "d9188c27b7d31063e13c30fd152db60bd84ca643",
+  "forkFileCount": 29,
+  "additionalForkFiles": {
+    "reductions/oeis-a387385.R1.lean": "0a9c1cae45e9ed7201399c1b2d13455acf1d355d",
+    "proofs/oeis-a387385.R1.H1.lean": "35ef021f3061234de817889662150c0c6c4f0dac",
+    "statements/mo-136421.lean": "16201ceee7bfd4540900ad164f1ebe3ba0d42f8f",
+    "proofs/mo-136421.lean": "6ea628a19af35b55c1825040ed64bd576f9f06e8",
+    "proofs/oeis-a129011.lean": "9e0a99407f876c24f96d9df142f9ce4410c1a466",
+    "statements/mo-158669.lean": "4c4051df029dfd6c814f3bc43b55d1a1447e453b",
+    "proofs/mo-158669.lean": "943a1602cd59777a77cbf95a97462e93455d5397",
+    "reductions/oeis-a160218.R2.lean": "9d399d24864fbec415f48b53702425c545438d75",
+    "reductions/mo-161287.R2.lean": "f1d59022cf07c44ad1f8e7422e56044755a4d043",
+    "proofs/mo-161287.R2.H2.lean": "39a06029fe342a6c0ca1a425b8cc9f63d3544e97",
+    "reductions/oeis-a273134.R2.lean": "7d5e386473946f127de6d6b9435dee946eb952ca",
+    "proofs/oeis-a273134.R2.H3.lean": "0ef055ce1fdab091fc4f4a23a8b0d514fdccf792",
+    "reductions/oeis-a273134.R2.H2.R1.lean": "dde163b5792ec04aff706d561c18f15fd4dda9c1",
+    "reductions/oeis-a394258.R1.H3.R1.lean": "9e03043e3b4dd7e6df36b7fbb200620bc13616c7",
+    "proofs/oeis-a394258.R1.H3.R1.H1.lean": "b1c7e9a3588d6e50ca89c2dcac05530b9d62d578",
+    "reductions/oeis-a394258.R1.H1.R2.lean": "f82016c16b8525005b0abd5efab2105d6930baa5",
+    "proofs/oeis-a394258.R1.H1.R2.H1.lean": "eccddf78e1b9bf901843dee31f171a0dc750b16b",
+    "statements/mo-163537.lean": "b9a63535a57f766df7f2fa762fa98327a1cd5da3",
+    "proofs/mo-163537.lean": "9f3e7a91770a317d9fc6d11004562ade329f9469",
+    "reductions/mo-156457.R1.lean": "89b3fe9c9411f9e40dad2b3d818ecd61d7b68bd5",
+    "proofs/mo-156457.R1.H2.lean": "c0d4bfc41e3b693613f45a2fff94d6258d930875",
+    "reductions/oeis-a394258.R1.H1.R3.lean": "371cc31844ea8ae533256334f2de2510dd04e9a7",
+    "proofs/oeis-a394258.R1.H1.R3.H1.lean": "5e747a7abcedc6f852905ad1587e3e1e2e417472",
+    "proofs/oeis-a394258.R1.H1.R3.H2.lean": "af3fb48ee2d5ca99895d06d094ca0d50d4c49e9f",
+    "reductions/oeis-a241927.R3.lean": "0c8d2525248f1431e6c9c6d5f90b43713b380dee",
+    "statements/mo-338121.lean": "681b9e2f95542214afdbed3fa50c9c3cd6045bab",
+    "proofs/mo-338121.lean": "65ceeb42e40329caaf38aecd92c5ba3241770d23"
+  },
+  "signedAndGithubMirrors": {
+    "pending": {},
+    "queue": {}
+  },
+  "metadataUpdateError": "HTTPError",
+  "descriptionLinksCurrentFork": false
+}

@@ -1,0 +1,9 @@
+{
+  "comment": "Conditional standalone theorem. Its published numerical premise has not been formalized in this run.",
+  "path": "A273134-class-number-bridge.lean",
+  "sha256": "c28fe0eb2fb204b540ee5e66edf43200b04717682f80c53e999132f1e64b3f72",
+  "dependency": "reductions/oeis-a273134.R2.H2.R1.lean",
+  "dependencySha256": "9c484b4dd2ba21b9064f3cc3391db76701bf2e3fff5244d3835affee79d2fea4",
+  "log": "'SunOrbit.class_number_bound_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]\nseconds=4.95 rss_kib=6856916 exit=0",
+  "verified": "Lean 4.33.1"
+}

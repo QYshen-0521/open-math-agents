@@ -1,0 +1,44 @@
+{
+  "oeis-a241927.R3": {
+    "sha256": "46c66aed223b236c15d4d1c3d99120b848be606ede4c0afbf220a5666f4f319d",
+    "theorems": [
+      "'OMA.R_oeis_a241927_R3.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_oeis_a241927_R3.classify_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_oeis_a241927_R3.ordinary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_oeis_a241927_R3.progression' depends on axioms: [propext, Quot.sound]",
+      "'OMA.R_oeis_a241927_R3.arbitrarily_large_summands' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "checkerSeconds": 3.48,
+    "kernel": true
+  },
+  "mo-156457.R1": {
+    "sha256": "e9238122894f0263c8032031096cd9d0730eb2f207ab1b1afc3580333ebe879e",
+    "theorems": [
+      "'OMA.R_mo_156457_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_mo_156457_R1.equation_degree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_mo_156457_R1.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_mo_156457_R1.standard_quadratics' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "checkerSeconds": 2.49,
+    "kernel": true
+  },
+  "oeis-a160218.R2": {
+    "sha256": "5c70025d0a13af814a5ca15d360e0388283dbb5039c515fd2563830a826bef8b",
+    "theorems": [
+      "'OMA.R_oeis_a160218_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_oeis_a160218_R2.all_values' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_oeis_a160218_R2.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_oeis_a160218_R2.first_prime_factor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "checkerSeconds": 2.85,
+    "kernel": true
+  },
+  "mo-161287.R2.H2": {
+    "sha256": "a651a525d1192c671339de6b3d750b9711dbd95d577bccc0fde08f0ba7247f58",
+    "theorems": [
+      "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "checkerSeconds": 10.91,
+    "kernel": true
+  }
+}

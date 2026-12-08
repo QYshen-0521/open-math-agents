@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "statements/mo-338121.lean": "e2c3d22524f4d3c0106713e6478e768bc03d1cced0e2eef98af37605f608dde3",
+    "proofs/mo-338121.lean": "58b817d17aded2115b2ab4950c64ae064a2438fa948df2d95582812a40252639"
+  },
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "exit": 0,
+      "seconds": 0.81
+    },
+    {
+      "exit": 0,
+      "seconds": 1.92
+    },
+    {
+      "exit": 0,
+      "seconds": 1.81
+    }
+  ]
+}

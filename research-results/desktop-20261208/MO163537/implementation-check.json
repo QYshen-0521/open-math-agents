@@ -1,0 +1,9 @@
+{
+  "exact_updates_compared_to_full_characteristic_polynomial": 30,
+  "sparse_numerical_test_dimensions": [
+    12,
+    25,
+    60
+  ],
+  "maximum_updated_pair_residual": 7.165530703825619e-10
+}

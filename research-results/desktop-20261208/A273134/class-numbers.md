@@ -25,3 +25,6 @@ Its squared norm is $2p$, and $s,t>0$ ensure the strict middle inequality. Choos
 Otherwise every orbit has a zero coordinate. The other two absolute coordinates $s,t$ are positive, because $p$ is not a square. They determine the diagonal solution $(0,|s-t|,s+t,0)$. Conversely $y,z$ recover the unordered positive pair as $(z-y)/2,(z+y)/2$. Two orbits again give two different solutions.
 
 The verified reduction `oeis-a273134.R2`, its proved third hypothesis, and the verified child `oeis-a273134.R2.H2.R1` cover the remaining indices of the proposition. Consequently the original conjecture has only the unbounded residue $n\equiv14\pmod{16}$ left at the level of this mathematical argument. Its formal Lean proof still requires the cited Gauss counting formula and the small class-number bound, or a different proof of their numerical consequence. This proposition makes no inference about the exceptional residue.
+
+
+The accompanying [Lean bridge](A273134-class-number-bridge.lean) defines $r_3$, proves the 48-element orbit bound, and derives the precise target `OMA.R_oeis_a273134_R2.H2` from the single numerical consequence of the two cited theorems. The bridge passed Lean 4.33.1 with standard axioms. Its external premise is explicit in `SunOrbit.class_number_bound_suffices`.

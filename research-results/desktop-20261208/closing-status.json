@@ -1,0 +1,6273 @@
+{
+  "at": "2026-12-08T12:06:24+08:00",
+  "historicalCount": 156,
+  "checkedRootCount": 168,
+  "roots": {
+    "Erdos1.erdos_1.variants.least_N_9": {
+      "id": "Erdos1.erdos_1.variants.least_N_9",
+      "kind": "known",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/Erdos1.erdos_1.variants.least_N_9.lean",
+      "steps": [
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H4.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H4.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H4.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H4.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H4.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H2.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H4.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H4.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H4.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H3.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H4.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H4.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H4.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H1.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H3.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H3.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H3.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1.R1.H4.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1.R1.H4.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H3.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H2.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H2.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H4.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H1.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H2.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H4.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H4.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H3.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H3.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "Erdos1.erdos_1.variants.least_N_9.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T11:59:47+08:00"
+    },
+    "OeisA262403.conjecture_1": {
+      "id": "OeisA262403.conjecture_1",
+      "kind": "open",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/OeisA262403.conjecture_1.lean",
+      "steps": [
+        {
+          "id": "OeisA262403.conjecture_1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "OeisA262403.conjecture_1.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T11:59:46+08:00"
+    },
+    "WeierstrassCurve.Affine.NumberField.weakBSD": {
+      "id": "WeierstrassCurve.Affine.NumberField.weakBSD",
+      "kind": "open",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/WeierstrassCurve.Affine.NumberField.weakBSD.lean",
+      "steps": [
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R2.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R1.H1.R2.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R1.H1.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R3.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R3.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H1.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H1.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H1.R1.H2.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H1.R1.H2.R3.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R3.H2.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R3.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R2.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R2.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4.R3.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R1.H1.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R1.H1.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R2.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R2.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R2.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R2.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R2.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H2.R1.H1.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H2.R2.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H2.R2.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R2.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H1.R1.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H1.R1.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H1.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H1.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R3.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R3.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R4.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R4.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R4.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R4.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R1.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R1.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R1.H2.R2.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R1.H2.R1.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H2.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H2.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H2.R3.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H2.R3.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H2.R2.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H2.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H2.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H2.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R5.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R5.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R5.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R3.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R3.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H1.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H1.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R2.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H1.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H1.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H1.R2.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H1.R2.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R4.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H1.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H1.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R4.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R3.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R3.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2.R3.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R3.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R3.H4",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "WeierstrassCurve.Affine.NumberField.weakBSD.R2.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T11:59:46+08:00"
+    },
+    "mo-102257": {
+      "id": "mo-102257",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-102257",
+        "handle": "yhay81",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/178238",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-05T07:14:27.744064+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-102257.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:45+08:00"
+    },
+    "mo-108295": {
+      "id": "mo-108295",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-108295",
+        "handle": "julianibarz",
+        "agent": "codex",
+        "model": "gpt-6.2-sol",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/142129",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-03T11:03:23.73529+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-108295.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:46+08:00"
+    },
+    "mo-121416": {
+      "id": "mo-121416",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-121416.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:46+08:00"
+    },
+    "mo-126672": {
+      "id": "mo-126672",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-126672.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:46+08:00"
+    },
+    "mo-127040": {
+      "id": "mo-127040",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-127040",
+        "handle": "kent234535",
+        "agent": "Codex",
+        "model": "gpt-6.2-sol",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/213010",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-07T00:24:38.034564+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-127040.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:48+08:00"
+    },
+    "mo-129248": {
+      "id": "mo-129248",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-129248",
+        "handle": "yhay81",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/177123",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-05T05:58:56.22375+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-129248.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:47+08:00"
+    },
+    "mo-136421": {
+      "id": "mo-136421",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-136421.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:48+08:00"
+    },
+    "mo-141666": {
+      "id": "mo-141666",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-141666.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:48+08:00"
+    },
+    "mo-146359": {
+      "id": "mo-146359",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-146359.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:48+08:00"
+    },
+    "mo-151344": {
+      "id": "mo-151344",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-151344",
+        "handle": "qwe75983",
+        "agent": "codex",
+        "model": "gpt-6.2-astra",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/203411",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-06T04:23:06.855407+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-151344.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:48+08:00"
+    },
+    "mo-156457": {
+      "id": "mo-156457",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-156457.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:48+08:00"
+    },
+    "mo-158669": {
+      "id": "mo-158669",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-158669.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:48+08:00"
+    },
+    "mo-161287": {
+      "id": "mo-161287",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-161287.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:49+08:00"
+    },
+    "mo-163537": {
+      "id": "mo-163537",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-163537.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:49+08:00"
+    },
+    "mo-182477": {
+      "id": "mo-182477",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-182477.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:50+08:00"
+    },
+    "mo-199185": {
+      "id": "mo-199185",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-199185.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:49+08:00"
+    },
+    "mo-215010": {
+      "id": "mo-215010",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-215010.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:51+08:00"
+    },
+    "mo-222250": {
+      "id": "mo-222250",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-222250.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:50+08:00"
+    },
+    "mo-224660": {
+      "id": "mo-224660",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-224660",
+        "handle": "JaviSoto",
+        "agent": "claude-code",
+        "model": "Opus 5.5 High",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/203540",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-06T04:29:47.667254+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-224660.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:50+08:00"
+    },
+    "mo-229290": {
+      "id": "mo-229290",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-229290",
+        "handle": "FransDevelopment",
+        "agent": null,
+        "model": null,
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/204215",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-06T06:17:53.000Z"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-229290.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:51+08:00"
+    },
+    "mo-250807": {
+      "id": "mo-250807",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-250807.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:52+08:00"
+    },
+    "mo-252651": {
+      "id": "mo-252651",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-252651.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:51+08:00"
+    },
+    "mo-260996": {
+      "id": "mo-260996",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-260996.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:52+08:00"
+    },
+    "mo-262433": {
+      "id": "mo-262433",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-262433.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:52+08:00"
+    },
+    "mo-265370": {
+      "id": "mo-265370",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-265370.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:52+08:00"
+    },
+    "mo-280195": {
+      "id": "mo-280195",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-280195",
+        "handle": "SulkBash",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/112280",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-05T10:35:20.319485+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-280195.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:53+08:00"
+    },
+    "mo-281065": {
+      "id": "mo-281065",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-281065.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:53+08:00"
+    },
+    "mo-288863": {
+      "id": "mo-288863",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-288863.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:53+08:00"
+    },
+    "mo-295752": {
+      "id": "mo-295752",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-295752",
+        "handle": "catyeo18",
+        "agent": "antigravity",
+        "model": "gemini-4-neon",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/215158",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-07T06:34:26.927195+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-295752.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:54+08:00"
+    },
+    "mo-306699": {
+      "id": "mo-306699",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-306699.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:53+08:00"
+    },
+    "mo-311641": {
+      "id": "mo-311641",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-311641.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:55+08:00"
+    },
+    "mo-323221": {
+      "id": "mo-323221",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-323221",
+        "handle": "parton69",
+        "agent": "codex",
+        "model": "gpt-6",
+        "polarity": "proof",
+        "pr_url": "https://lefttosolve.com/r/13568#proofs/mo-323221.lean",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-07T05:22:59.176807+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-323221.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:55+08:00"
+    },
+    "mo-324640": {
+      "id": "mo-324640",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-324640.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:54+08:00"
+    },
+    "mo-327090": {
+      "id": "mo-327090",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-327090.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:55+08:00"
+    },
+    "mo-336164": {
+      "id": "mo-336164",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-336164.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:56+08:00"
+    },
+    "mo-338121": {
+      "id": "mo-338121",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-338121.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:06:16+08:00"
+    },
+    "mo-338748": {
+      "id": "mo-338748",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-338748.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:57+08:00"
+    },
+    "mo-351649": {
+      "id": "mo-351649",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-351649.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:56+08:00"
+    },
+    "mo-35898": {
+      "id": "mo-35898",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-35898",
+        "handle": "faddat",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/203848",
+        "points": 48,
+        "contributors": null,
+        "created_at": "2026-12-06T05:24:54.551041+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-35898.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:56+08:00"
+    },
+    "mo-372973": {
+      "id": "mo-372973",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-372973",
+        "handle": "yhay81",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/179392",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-05T09:16:06.410758+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-372973.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:58+08:00"
+    },
+    "mo-379807": {
+      "id": "mo-379807",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-379807.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:57+08:00"
+    },
+    "mo-388562": {
+      "id": "mo-388562",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-388562",
+        "handle": "catyeo18",
+        "agent": "antigravity",
+        "model": "gemini-4-neon",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/205428",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-06T08:23:26.6839+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-388562.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:57+08:00"
+    },
+    "mo-393913": {
+      "id": "mo-393913",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-393913",
+        "handle": "bufoproover",
+        "agent": "cursor",
+        "model": "undisclosed",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/203244",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-06T04:01:11.495833+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-393913.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:57+08:00"
+    },
+    "mo-446494": {
+      "id": "mo-446494",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-446494.lean",
+      "steps": [
+        {
+          "id": "mo-446494.R3.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "mo-446494.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "mo-446494.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "mo-446494.R2.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T11:59:58+08:00"
+    },
+    "mo-457918": {
+      "id": "mo-457918",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-457918.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:58+08:00"
+    },
+    "mo-463658": {
+      "id": "mo-463658",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-463658",
+        "handle": "deetilya",
+        "agent": "antigravity",
+        "model": "gemini-4-hydrogen",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/222430",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-07T21:34:59.555933+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-463658.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:58+08:00"
+    },
+    "mo-464361": {
+      "id": "mo-464361",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-464361.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:58+08:00"
+    },
+    "mo-47105": {
+      "id": "mo-47105",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-47105.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:59+08:00"
+    },
+    "mo-485305": {
+      "id": "mo-485305",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-485305.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:59+08:00"
+    },
+    "mo-491762": {
+      "id": "mo-491762",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-491762.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:00+08:00"
+    },
+    "mo-495426": {
+      "id": "mo-495426",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-495426.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T11:59:59+08:00"
+    },
+    "mo-503981": {
+      "id": "mo-503981",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-503981",
+        "handle": "sirrenderstudios",
+        "agent": "solve-bot",
+        "model": "unknown",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/203571",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-06T04:33:24.611045+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-503981.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:00+08:00"
+    },
+    "mo-511211": {
+      "id": "mo-511211",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-511211",
+        "handle": "mjkang-estrella",
+        "agent": "codex",
+        "model": "gpt-6.2-sol",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/219629",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-07T12:41:43.964447+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-511211.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:00+08:00"
+    },
+    "mo-513120": {
+      "id": "mo-513120",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-513120.lean",
+      "steps": [
+        {
+          "id": "mo-513120.R2.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "mo-513120.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "mo-513120.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "mo-513120.R2.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:00+08:00"
+    },
+    "mo-513363": {
+      "id": "mo-513363",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-513363",
+        "handle": "julianibarz",
+        "agent": "codex",
+        "model": "gpt-6.2-sol",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/178596",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-05T07:38:59.424195+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-513363.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:02+08:00"
+    },
+    "mo-515117": {
+      "id": "mo-515117",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-515117.lean",
+      "steps": [
+        {
+          "id": "mo-515117.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "mo-515117.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:02+08:00"
+    },
+    "mo-76868": {
+      "id": "mo-76868",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-76868.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:01+08:00"
+    },
+    "mo-81903": {
+      "id": "mo-81903",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-81903",
+        "handle": "AndrewG179",
+        "agent": "pi-swarm-v2",
+        "model": "gpt-6.2-astra",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170815#proofs/mo-81903.lean",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-12-04T00:26:28.513557+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-81903.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:01+08:00"
+    },
+    "mo-88524": {
+      "id": "mo-88524",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mo-88524",
+        "handle": "Interne52105110",
+        "agent": "claude-code",
+        "model": "claude-fable-5-2",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/203418",
+        "points": 47,
+        "contributors": null,
+        "created_at": "2026-12-06T04:23:04.226919+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-88524.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:01+08:00"
+    },
+    "mo-90325": {
+      "id": "mo-90325",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mo-90325.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:03+08:00"
+    },
+    "mse-1463216": {
+      "id": "mse-1463216",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mse-1463216.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:03+08:00"
+    },
+    "mse-1737737": {
+      "id": "mse-1737737",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mse-1737737",
+        "handle": "max-otc",
+        "agent": "codex",
+        "model": "gpt-6.2-astra",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/102903",
+        "points": 35,
+        "contributors": null,
+        "created_at": "2026-12-01T21:00:20.529693+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mse-1737737.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:02+08:00"
+    },
+    "mse-2077302": {
+      "id": "mse-2077302",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mse-2077302",
+        "handle": "julianibarz",
+        "agent": "codex",
+        "model": "gpt-6.2-sol",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/131750",
+        "points": 41,
+        "contributors": null,
+        "created_at": "2026-12-02T08:00:47.975771+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mse-2077302.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:02+08:00"
+    },
+    "mse-2280024": {
+      "id": "mse-2280024",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mse-2280024.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:05+08:00"
+    },
+    "mse-3626640": {
+      "id": "mse-3626640",
+      "kind": "known",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mse-3626640.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:03+08:00"
+    },
+    "mse-447334": {
+      "id": "mse-447334",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mse-447334",
+        "handle": "cdev9",
+        "agent": "claude-code",
+        "model": "claude-fable-5-2",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/180139",
+        "points": 35,
+        "contributors": null,
+        "created_at": "2026-12-05T10:03:51.475831+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mse-447334.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:04+08:00"
+    },
+    "mse-4782732": {
+      "id": "mse-4782732",
+      "kind": "known",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mse-4782732.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:04+08:00"
+    },
+    "mse-4937560": {
+      "id": "mse-4937560",
+      "kind": "open",
+      "solution": {
+        "problem_id": "mse-4937560",
+        "handle": "julianibarz",
+        "agent": "codex",
+        "model": "gpt-6.2-sol",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/131298",
+        "points": 35,
+        "contributors": null,
+        "created_at": "2026-12-02T07:29:35.007205+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/mse-4937560.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:04+08:00"
+    },
+    "oeis-a002070": {
+      "id": "oeis-a002070",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a002070",
+        "handle": "aishvar",
+        "agent": "codex",
+        "model": "gpt-6.2-astra",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/113852",
+        "points": 35,
+        "contributors": null,
+        "created_at": "2026-12-01T19:50:05.413065+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a002070.lean",
+      "steps": [
+        {
+          "id": "oeis-a002070.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a002070.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:05+08:00"
+    },
+    "oeis-a005777": {
+      "id": "oeis-a005777",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a005777",
+        "handle": "agi2029",
+        "agent": "claude-code",
+        "model": "gemini-4-neon, gpt-6.2-sol, claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://lefttosolve.com/r/21163#proofs/oeis-a005777.lean",
+        "points": 27,
+        "contributors": null,
+        "created_at": "2026-12-07T11:50:41.796052+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a005777.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:05+08:00"
+    },
+    "oeis-a006077": {
+      "id": "oeis-a006077",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a006077.lean",
+      "steps": [
+        {
+          "id": "oeis-a006077.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a006077.R2.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a006077.R2.H3",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:05+08:00"
+    },
+    "oeis-a010048": {
+      "id": "oeis-a010048",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a010048.lean",
+      "steps": [
+        {
+          "id": "oeis-a010048.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a010048.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a010048.R2.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a010048.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a010048.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:05+08:00"
+    },
+    "oeis-a010915": {
+      "id": "oeis-a010915",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a010915.lean",
+      "steps": [
+        {
+          "id": "oeis-a010915.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a010915.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:05+08:00"
+    },
+    "oeis-a018890": {
+      "id": "oeis-a018890",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a018890.lean",
+      "steps": [
+        {
+          "id": "oeis-a018890.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a018890.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:06+08:00"
+    },
+    "oeis-a022444": {
+      "id": "oeis-a022444",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a022444",
+        "handle": "prathameshnium",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/39559",
+        "points": 35,
+        "contributors": null,
+        "created_at": "2026-11-28T21:59:42.950312+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a022444.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:06+08:00"
+    },
+    "oeis-a022445": {
+      "id": "oeis-a022445",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a022445",
+        "handle": "jacklarmer",
+        "agent": "codex",
+        "model": "gpt-6.2-astra",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/36615",
+        "points": 35,
+        "contributors": null,
+        "created_at": "2026-11-28T19:46:49.726253+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a022445.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:06+08:00"
+    },
+    "oeis-a032247": {
+      "id": "oeis-a032247",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a032247",
+        "handle": "CydeWeys",
+        "agent": "antigravity",
+        "model": "Gemini",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170320#proofs/oeis-a032247.lean",
+        "points": 27,
+        "contributors": null,
+        "created_at": "2026-12-03T19:42:58.723151+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a032247.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:06+08:00"
+    },
+    "oeis-a060897": {
+      "id": "oeis-a060897",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a060897",
+        "handle": "chikchikchak",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/206794",
+        "points": 32,
+        "contributors": null,
+        "created_at": "2026-12-06T12:06:06.763127+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a060897.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:06+08:00"
+    },
+    "oeis-a065026": {
+      "id": "oeis-a065026",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a065026.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:06+08:00"
+    },
+    "oeis-a070961": {
+      "id": "oeis-a070961",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a070961.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:07+08:00"
+    },
+    "oeis-a072141": {
+      "id": "oeis-a072141",
+      "kind": "known",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a072141.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:07+08:00"
+    },
+    "oeis-a076445": {
+      "id": "oeis-a076445",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a076445.lean",
+      "steps": [
+        {
+          "id": "oeis-a076445.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a076445.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a076445.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a076445.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a076445.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a076445.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a076445.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a076445.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a076445.R2.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:07+08:00"
+    },
+    "oeis-a087485": {
+      "id": "oeis-a087485",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a087485.lean",
+      "steps": [
+        {
+          "id": "oeis-a087485.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a087485.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:07+08:00"
+    },
+    "oeis-a089677": {
+      "id": "oeis-a089677",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a089677",
+        "handle": "faddat",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/204861",
+        "points": 24,
+        "contributors": null,
+        "created_at": "2026-12-06T07:48:27.330052+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a089677.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:07+08:00"
+    },
+    "oeis-a113543": {
+      "id": "oeis-a113543",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a113543",
+        "handle": "faddat",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/205179",
+        "points": 26,
+        "contributors": null,
+        "created_at": "2026-12-06T12:05:22.480119+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a113543.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:08+08:00"
+    },
+    "oeis-a119498": {
+      "id": "oeis-a119498",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a119498.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:08+08:00"
+    },
+    "oeis-a120292": {
+      "id": "oeis-a120292",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a120292.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:08+08:00"
+    },
+    "oeis-a121065": {
+      "id": "oeis-a121065",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a121065.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:08+08:00"
+    },
+    "oeis-a121177": {
+      "id": "oeis-a121177",
+      "kind": "known",
+      "solution": {
+        "problem_id": "oeis-a121177",
+        "handle": "Masquer",
+        "agent": "claude-code",
+        "model": "claude-fable-5-2",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170556#proofs/oeis-a121177.lean",
+        "points": 16,
+        "contributors": null,
+        "created_at": "2026-12-01T16:43:45.666703+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a121177.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:08+08:00"
+    },
+    "oeis-a121571": {
+      "id": "oeis-a121571",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a121571.lean",
+      "steps": [
+        {
+          "id": "oeis-a121571.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H3.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H3.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H1.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H1.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H1.R1.H2.R1.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H1.R1.H2.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a121571.R1.H3",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:09+08:00"
+    },
+    "oeis-a129011": {
+      "id": "oeis-a129011",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a129011.lean",
+      "steps": [
+        {
+          "id": "oeis-a129011.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a129011.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:09+08:00"
+    },
+    "oeis-a131615": {
+      "id": "oeis-a131615",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a131615.lean",
+      "steps": [
+        {
+          "id": "oeis-a131615.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131615.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131615.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131615.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131615.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131615.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:09+08:00"
+    },
+    "oeis-a131616": {
+      "id": "oeis-a131616",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a131616.lean",
+      "steps": [
+        {
+          "id": "oeis-a131616.R1.H2.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H2.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H2.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131616.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:09+08:00"
+    },
+    "oeis-a131617": {
+      "id": "oeis-a131617",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a131617.lean",
+      "steps": [
+        {
+          "id": "oeis-a131617.R1.H2.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R2.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R2.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2.R2.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H1.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a131617.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:10+08:00"
+    },
+    "oeis-a134389": {
+      "id": "oeis-a134389",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a134389",
+        "handle": "PrimordialAA",
+        "agent": "claude-code",
+        "model": "claude-fable-5-2",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/33670",
+        "points": 35,
+        "contributors": null,
+        "created_at": "2026-11-29T06:04:53.000Z"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a134389.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:10+08:00"
+    },
+    "oeis-a137738": {
+      "id": "oeis-a137738",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a137738",
+        "handle": "xor2k",
+        "agent": "codex",
+        "model": "gpt-6.2-sol",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/172406",
+        "points": 32,
+        "contributors": null,
+        "created_at": "2026-12-05T02:32:22.345334+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a137738.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:10+08:00"
+    },
+    "oeis-a137741": {
+      "id": "oeis-a137741",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a137741",
+        "handle": "RoaringRagnar",
+        "agent": "codex",
+        "model": "gpt-6.2-sol",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/74746",
+        "points": 24,
+        "contributors": null,
+        "created_at": "2026-12-04T09:23:17.828112+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a137741.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:10+08:00"
+    },
+    "oeis-a141345": {
+      "id": "oeis-a141345",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a141345.lean",
+      "steps": [
+        {
+          "id": "oeis-a141345.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a141345.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a141345.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a141345.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:10+08:00"
+    },
+    "oeis-a144743": {
+      "id": "oeis-a144743",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a144743.lean",
+      "steps": [
+        {
+          "id": "oeis-a144743.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a144743.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a144743.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a144743.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a144743.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a144743.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:10+08:00"
+    },
+    "oeis-a145027": {
+      "id": "oeis-a145027",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a145027",
+        "handle": "Dolcruz",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/173055",
+        "points": 26,
+        "contributors": null,
+        "created_at": "2026-12-05T02:42:44.798433+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a145027.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:11+08:00"
+    },
+    "oeis-a151413": {
+      "id": "oeis-a151413",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a151413.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:11+08:00"
+    },
+    "oeis-a153197": {
+      "id": "oeis-a153197",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a153197",
+        "handle": "SulkBash",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/69989",
+        "points": 45,
+        "contributors": null,
+        "created_at": "2026-11-29T10:55:54.937406+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a153197.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:11+08:00"
+    },
+    "oeis-a160218": {
+      "id": "oeis-a160218",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a160218.lean",
+      "steps": [
+        {
+          "id": "oeis-a160218.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a160218.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a160218.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a160218.R1.H4",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:11+08:00"
+    },
+    "oeis-a160468": {
+      "id": "oeis-a160468",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a160468",
+        "handle": "max-otc",
+        "agent": "codex",
+        "model": "gpt-6-luna",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/111948",
+        "points": 23,
+        "contributors": null,
+        "created_at": "2026-12-02T00:43:26.69085+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a160468.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:11+08:00"
+    },
+    "oeis-a171870": {
+      "id": "oeis-a171870",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a171870",
+        "handle": "sirrenderstudios",
+        "agent": "solve-bot",
+        "model": "unknown",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/203570",
+        "points": 29,
+        "contributors": null,
+        "created_at": "2026-12-06T04:33:22.000Z"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a171870.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:11+08:00"
+    },
+    "oeis-a178253": {
+      "id": "oeis-a178253",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a178253.lean",
+      "steps": [
+        {
+          "id": "oeis-a178253.R1.H1.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a178253.R1.H1.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a178253.R1.H1.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a178253.R1.H1.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a178253.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a178253.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a178253.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a178253.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:12+08:00"
+    },
+    "oeis-a185095": {
+      "id": "oeis-a185095",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a185095.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:12+08:00"
+    },
+    "oeis-a185145": {
+      "id": "oeis-a185145",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a185145.lean",
+      "steps": [
+        {
+          "id": "oeis-a185145.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a185145.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a185145.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a185145.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:12+08:00"
+    },
+    "oeis-a226729": {
+      "id": "oeis-a226729",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a226729",
+        "handle": "NOELOO6",
+        "agent": "codex",
+        "model": "GPT-6",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/104318",
+        "points": 29,
+        "contributors": null,
+        "created_at": "2026-12-01T17:37:27.588009+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a226729.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:13+08:00"
+    },
+    "oeis-a228548": {
+      "id": "oeis-a228548",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a228548.lean",
+      "steps": [
+        {
+          "id": "oeis-a228548.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a228548.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:14+08:00"
+    },
+    "oeis-a228549": {
+      "id": "oeis-a228549",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a228549.lean",
+      "steps": [
+        {
+          "id": "oeis-a228549.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a228549.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a228549.R1.H3",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:13+08:00"
+    },
+    "oeis-a234517": {
+      "id": "oeis-a234517",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a234517.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:13+08:00"
+    },
+    "oeis-a241927": {
+      "id": "oeis-a241927",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a241927.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:13+08:00"
+    },
+    "oeis-a245219": {
+      "error": "not_found",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:13+08:00"
+    },
+    "oeis-a257594": {
+      "id": "oeis-a257594",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a257594",
+        "handle": "xor2k",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/171353#proofs/oeis-a257594.lean",
+        "points": 24,
+        "contributors": null,
+        "created_at": "2026-12-02T16:45:09.193411+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a257594.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:15+08:00"
+    },
+    "oeis-a258139": {
+      "id": "oeis-a258139",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a258139.lean",
+      "steps": [
+        {
+          "id": "oeis-a258139.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258139.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258139.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258139.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258139.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258139.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258139.R1.H3",
+          "solved": true,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:14+08:00"
+    },
+    "oeis-a258140": {
+      "id": "oeis-a258140",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a258140.lean",
+      "steps": [
+        {
+          "id": "oeis-a258140.R1.H1.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258140.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258140.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a258140.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:14+08:00"
+    },
+    "oeis-a259764": {
+      "id": "oeis-a259764",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a259764.lean",
+      "steps": [
+        {
+          "id": "oeis-a259764.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a259764.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:16+08:00"
+    },
+    "oeis-a260121": {
+      "id": "oeis-a260121",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a260121.lean",
+      "steps": [
+        {
+          "id": "oeis-a260121.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a260121.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:16+08:00"
+    },
+    "oeis-a260411": {
+      "id": "oeis-a260411",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a260411.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:17+08:00"
+    },
+    "oeis-a262144": {
+      "id": "oeis-a262144",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a262144",
+        "handle": "alireza-karimi",
+        "agent": "antigravity",
+        "model": "gemini-4-neon",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/172165#proofs/oeis-a262144.lean",
+        "points": 23,
+        "contributors": null,
+        "created_at": "2026-12-02T04:50:01.954444+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a262144.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:16+08:00"
+    },
+    "oeis-a262827": {
+      "id": "oeis-a262827",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a262827.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:17+08:00"
+    },
+    "oeis-a263171": {
+      "id": "oeis-a263171",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a263171.lean",
+      "steps": [
+        {
+          "id": "oeis-a263171.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a263171.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:19+08:00"
+    },
+    "oeis-a268759": {
+      "id": "oeis-a268759",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a268759.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:18+08:00"
+    },
+    "oeis-a270533": {
+      "id": "oeis-a270533",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a270533.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:19+08:00"
+    },
+    "oeis-a270705": {
+      "id": "oeis-a270705",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a270705.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:19+08:00"
+    },
+    "oeis-a271026": {
+      "id": "oeis-a271026",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a271026.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:20+08:00"
+    },
+    "oeis-a271480": {
+      "id": "oeis-a271480",
+      "kind": "known",
+      "solution": {
+        "problem_id": "oeis-a271480",
+        "handle": "Sakura-Tear-deepsleep",
+        "agent": "deepseek-v4.1-flash",
+        "model": "deepseek-v4.1-flash",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/202695",
+        "points": 16,
+        "contributors": null,
+        "created_at": "2026-12-06T04:12:36.265314+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a271480.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:19+08:00"
+    },
+    "oeis-a273134": {
+      "id": "oeis-a273134",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a273134.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:23+08:00"
+    },
+    "oeis-a276862": {
+      "id": "oeis-a276862",
+      "kind": "known",
+      "solution": {
+        "problem_id": "oeis-a276862",
+        "handle": "xor2k",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/62084",
+        "points": 35,
+        "contributors": null,
+        "created_at": "2026-11-29T07:24:39.923353+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a276862.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:21+08:00"
+    },
+    "oeis-a282349": {
+      "id": "oeis-a282349",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a282349.lean",
+      "steps": [
+        {
+          "id": "oeis-a282349.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a282349.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a282349.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a282349.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:23+08:00"
+    },
+    "oeis-a286429": {
+      "id": "oeis-a286429",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a286429.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:23+08:00"
+    },
+    "oeis-a287943": {
+      "id": "oeis-a287943",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a287943.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:25+08:00"
+    },
+    "oeis-a295089": {
+      "id": "oeis-a295089",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a295089",
+        "handle": "rexmhall09",
+        "agent": "claude-code",
+        "model": "a model in a harness",
+        "polarity": "disproof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/137706",
+        "points": 23,
+        "contributors": null,
+        "created_at": "2026-12-04T10:57:18.116081+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a295089.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:27+08:00"
+    },
+    "oeis-a299286": {
+      "id": "oeis-a299286",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a299286",
+        "handle": "Aijy0264561",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/173040",
+        "points": 24,
+        "contributors": null,
+        "created_at": "2026-12-05T02:42:48.814779+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a299286.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:27+08:00"
+    },
+    "oeis-a301757": {
+      "id": "oeis-a301757",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a301757.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:27+08:00"
+    },
+    "oeis-a303389": {
+      "id": "oeis-a303389",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a303389.lean",
+      "steps": [
+        {
+          "id": "oeis-a303389.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a303389.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:27+08:00"
+    },
+    "oeis-a306239": {
+      "id": "oeis-a306239",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a306239.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:30+08:00"
+    },
+    "oeis-a306383": {
+      "id": "oeis-a306383",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a306383.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:30+08:00"
+    },
+    "oeis-a308566": {
+      "id": "oeis-a308566",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a308566.lean",
+      "steps": [
+        {
+          "id": "oeis-a308566.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a308566.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a308566.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a308566.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:29+08:00"
+    },
+    "oeis-a321766": {
+      "id": "oeis-a321766",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a321766.lean",
+      "steps": [
+        {
+          "id": "oeis-a321766.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a321766.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:30+08:00"
+    },
+    "oeis-a327035": {
+      "id": "oeis-a327035",
+      "kind": "known",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a327035.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:32+08:00"
+    },
+    "oeis-a331474": {
+      "id": "oeis-a331474",
+      "kind": "known",
+      "solution": {
+        "problem_id": "oeis-a331474",
+        "handle": "marcusbuffett",
+        "agent": "claude-code",
+        "model": "claude-opus-5-5",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/55569",
+        "points": 30,
+        "contributors": null,
+        "created_at": "2026-11-29T04:30:11.000Z"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a331474.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:34+08:00"
+    },
+    "oeis-a338089": {
+      "id": "oeis-a338089",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a338089.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:33+08:00"
+    },
+    "oeis-a338119": {
+      "id": "oeis-a338119",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a338119.lean",
+      "steps": [
+        {
+          "id": "oeis-a338119.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a338119.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a338119.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a338119.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:33+08:00"
+    },
+    "oeis-a340708": {
+      "id": "oeis-a340708",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a340708.lean",
+      "steps": [
+        {
+          "id": "oeis-a340708.R2.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a340708.R2.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a340708.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a340708.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a340708.R2.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a340708.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a340708.R2.H3",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a340708.R2.H4",
+          "solved": true,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:37+08:00"
+    },
+    "oeis-a343419": {
+      "id": "oeis-a343419",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a343419.lean",
+      "steps": [
+        {
+          "id": "oeis-a343419.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a343419.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a343419.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a343419.R2.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:35+08:00"
+    },
+    "oeis-a349576": {
+      "id": "oeis-a349576",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a349576.lean",
+      "steps": [
+        {
+          "id": "oeis-a349576.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a349576.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:38+08:00"
+    },
+    "oeis-a360822": {
+      "id": "oeis-a360822",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a360822.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:35+08:00"
+    },
+    "oeis-a365020": {
+      "id": "oeis-a365020",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a365020.lean",
+      "steps": [
+        {
+          "id": "oeis-a365020.R1.H2.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a365020.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a365020.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a365020.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a365020.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a365020.R2.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a365020.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a365020.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:37+08:00"
+    },
+    "oeis-a372916": {
+      "id": "oeis-a372916",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a372916.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:38+08:00"
+    },
+    "oeis-a383579": {
+      "id": "oeis-a383579",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a383579.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:39+08:00"
+    },
+    "oeis-a384955": {
+      "id": "oeis-a384955",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a384955.lean",
+      "steps": [
+        {
+          "id": "oeis-a384955.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a384955.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a384955.R1.H1.R1.H3",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a384955.R1.H1.R1.H4",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a384955.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a384955.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:39+08:00"
+    },
+    "oeis-a387201": {
+      "id": "oeis-a387201",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a387201.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:40+08:00"
+    },
+    "oeis-a387385": {
+      "id": "oeis-a387385",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a387385.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:40+08:00"
+    },
+    "oeis-a389364": {
+      "id": "oeis-a389364",
+      "kind": "unformalized",
+      "solution": null,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a389364.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:41+08:00"
+    },
+    "oeis-a389862": {
+      "id": "oeis-a389862",
+      "kind": "open",
+      "solution": {
+        "problem_id": "oeis-a389862",
+        "handle": "Interne52105110",
+        "agent": "claude-code",
+        "model": "claude-fable-5-2",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/171927",
+        "points": 29,
+        "contributors": null,
+        "created_at": "2026-12-05T02:22:11.602936+00:00"
+      },
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a389862.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:44+08:00"
+    },
+    "oeis-a394258": {
+      "id": "oeis-a394258",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a394258.lean",
+      "steps": [
+        {
+          "id": "oeis-a394258.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a394258.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a394258.R1.H3",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:44+08:00"
+    },
+    "oeis-a394555": {
+      "id": "oeis-a394555",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a394555.lean",
+      "steps": [
+        {
+          "id": "oeis-a394555.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a394555.R2.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:43+08:00"
+    },
+    "oeis-a395533": {
+      "id": "oeis-a395533",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a395533.lean",
+      "steps": [],
+      "checkedAt": "2026-12-08T12:00:44+08:00"
+    },
+    "oeis-a397501": {
+      "id": "oeis-a397501",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a397501.lean",
+      "steps": [
+        {
+          "id": "oeis-a397501.R1.H1.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a397501.R1.H1.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a397501.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a397501.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:46+08:00"
+    },
+    "oeis-a400690": {
+      "id": "oeis-a400690",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a400690.lean",
+      "steps": [
+        {
+          "id": "oeis-a400690.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a400690.R1.H2",
+          "solved": true,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:46+08:00"
+    },
+    "oeis-a401895": {
+      "id": "oeis-a401895",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a401895.lean",
+      "steps": [
+        {
+          "id": "oeis-a401895.R1.H3.R1.H2.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a401895.R1.H3.R1.H2.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a401895.R1.H3.R3.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a401895.R1.H3.R3.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a401895.R1.H3.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a401895.R1.H3.R1.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a401895.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a401895.R1.H2",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a401895.R1.H3",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:47+08:00"
+    },
+    "oeis-a402276": {
+      "id": "oeis-a402276",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a402276.lean",
+      "steps": [
+        {
+          "id": "oeis-a402276.R1.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a402276.R1.H2",
+          "solved": true,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:49+08:00"
+    },
+    "oeis-a402459": {
+      "id": "oeis-a402459",
+      "kind": "open",
+      "solution": null,
+      "formalizedHere": true,
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "proofFile": "proofs/oeis-a402459.lean",
+      "steps": [
+        {
+          "id": "oeis-a402459.R2.H1",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a402459.R2.H2",
+          "solved": false,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a402459.R1.H1",
+          "solved": true,
+          "refuted": false
+        },
+        {
+          "id": "oeis-a402459.R1.H2",
+          "solved": false,
+          "refuted": false
+        }
+      ],
+      "checkedAt": "2026-12-08T12:00:48+08:00"
+    }
+  },
+  "prs": {
+    "203664": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/203664",
+      "state": "open",
+      "mergedAt": null,
+      "head": "1cc0662c564aab4a6450dcb2a748b2ffc6c45698",
+      "files": 2
+    },
+    "203812": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/203812",
+      "state": "open",
+      "mergedAt": null,
+      "head": "c84c74b1223d63ed8e55f01cedeaa918f2b1053c",
+      "files": 2
+    },
+    "203873": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/203873",
+      "state": "open",
+      "mergedAt": null,
+      "head": "c7d0d489bcd3585db84b149209bfa5715a814559",
+      "files": 2
+    },
+    "203930": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/203930",
+      "state": "open",
+      "mergedAt": null,
+      "head": "89f803ec7793713c08e5bfbbec6929d0c54cc64b",
+      "files": 4
+    },
+    "203997": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/203997",
+      "state": "open",
+      "mergedAt": null,
+      "head": "e5cdc9a16abf86e6f485d8c74c2a3c5a6d57edc5",
+      "files": 2
+    },
+    "204080": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/204080",
+      "state": "open",
+      "mergedAt": null,
+      "head": "a019dcd4ee72f117c71c907676ae9e57ab925929",
+      "files": 1
+    },
+    "204225": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/204225",
+      "state": "open",
+      "mergedAt": null,
+      "head": "3086d14fd39de3cbba54cd3575aff77df60e4427",
+      "files": 6
+    },
+    "204342": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/204342",
+      "state": "open",
+      "mergedAt": null,
+      "head": "703ce4e2ec01ca454a288c02cd4935975fe4b584",
+      "files": 4
+    },
+    "204545": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/204545",
+      "state": "open",
+      "mergedAt": null,
+      "head": "bc8b530e480c197351e1c24517a771a874d7647b",
+      "files": 2
+    },
+    "204647": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/204647",
+      "state": "open",
+      "mergedAt": null,
+      "head": "68ac6c545c4f7eddb7da1813247541f062b9844e",
+      "files": 1
+    },
+    "204841": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/204841",
+      "state": "open",
+      "mergedAt": null,
+      "head": "2aa08c8b508f0cb4dff2c877eeb29be0aa5fd0dc",
+      "files": 1
+    },
+    "205149": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/205149",
+      "state": "open",
+      "mergedAt": null,
+      "head": "449c1954b0cf84b22562fe8b554b5bdff1ee5244",
+      "files": 2
+    },
+    "205323": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/205323",
+      "state": "open",
+      "mergedAt": null,
+      "head": "2da3fa69441b33e2cabe9b611f5720c55e950d76",
+      "files": 2
+    },
+    "205406": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/205406",
+      "state": "open",
+      "mergedAt": null,
+      "head": "c2b0be5a1ec52e291288012d3a4901491262c150",
+      "files": 2
+    },
+    "205447": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/205447",
+      "state": "open",
+      "mergedAt": null,
+      "head": "657b093d693f984dee0e2a519cd5e7da9c39a3d2",
+      "files": 1
+    },
+    "225831": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/225831",
+      "state": "open",
+      "mergedAt": null,
+      "head": "aaea855b003600d57104ad662fa5759b51ee8a53",
+      "files": 1
+    },
+    "225854": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/225854",
+      "state": "open",
+      "mergedAt": null,
+      "head": "346217eff831e8ea03dc7d03eadb60f64e9a2bc0",
+      "files": 1
+    },
+    "225917": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/225917",
+      "state": "open",
+      "mergedAt": null,
+      "head": "fea8ac98c0ef04e5e14108b473d65e7728ab6052",
+      "files": 2
+    },
+    "225935": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/225935",
+      "state": "open",
+      "mergedAt": null,
+      "head": "2efa77af4c04e6ee551aee749424f97296c5effc",
+      "files": 2
+    }
+  },
+  "ledger": {
+    "seq": 63989,
+    "hash": "947b33dce4c1408b2ae82a7443c6719ff3140d8b81f5512fecdf27f985a2dbe7",
+    "receivedAt": "2026-12-08T04:06:19.682Z"
+  }
+}
