@@ -1,0 +1,5 @@
+{
+  "sha256": "3c91fdc4c42edcd85dafdd1b4dc0cea66a23cea7fd5d5be8df4288e04cace215",
+  "axioms": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "firstSiteReceipt": 63162
+}

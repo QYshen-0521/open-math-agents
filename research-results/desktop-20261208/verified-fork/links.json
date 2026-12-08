@@ -1,0 +1,143 @@
+{
+  "reductions/oeis-a273134.R2.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/cb16005e817c2f951b00555d23e2f145379751ae/reductions/oeis-a273134.R2.lean",
+    "sha256": "006775e4021d1d448318b20006d1dbbd55a0393411c3e42822b051a8e6375b99",
+    "gitBlob": "7d5e386473946f127de6d6b9435dee946eb952ca"
+  },
+  "proofs/oeis-a273134.R2.H3.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/cb16005e817c2f951b00555d23e2f145379751ae/proofs/oeis-a273134.R2.H3.lean",
+    "sha256": "ef8242dac044595211f357c15af3d4650d4da73233dbaced65de442e624464d4",
+    "gitBlob": "0ef055ce1fdab091fc4f4a23a8b0d514fdccf792"
+  },
+  "reductions/oeis-a273134.R2.H2.R1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/cb16005e817c2f951b00555d23e2f145379751ae/reductions/oeis-a273134.R2.H2.R1.lean",
+    "sha256": "9c484b4dd2ba21b9064f3cc3391db76701bf2e3fff5244d3835affee79d2fea4",
+    "gitBlob": "dde163b5792ec04aff706d561c18f15fd4dda9c1"
+  },
+  "proofs/oeis-a129011.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/ec73718387d5ffed1f4c014c851502f43c11e60d/proofs/oeis-a129011.lean",
+    "sha256": "e3250585fedb4a33d278475c1d0023cf61ca2a43882abe6e3a9fd7162b931fae",
+    "gitBlob": "9e0a99407f876c24f96d9df142f9ce4410c1a466"
+  },
+  "reductions/oeis-a241927.R2.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/346217eff831e8ea03dc7d03eadb60f64e9a2bc0/reductions/oeis-a241927.R2.lean",
+    "sha256": "b189ec6c0d94cbefb3763d09a3fb2b5325c305378afc333b9fea20afce4a825f",
+    "gitBlob": "9019d76e427009c1a1b891ee4f633f15699ac8ba",
+    "confirmedPull": "https://github.com/lefttosolve2/open-math-agents/pull/225854"
+  },
+  "reductions/oeis-a394258.R1.H3.R1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/2d353cc8de5031df27a99962c41774520789d8e2/reductions/oeis-a394258.R1.H3.R1.lean",
+    "sha256": "46a56477cc8e5d47bf09ad2779f45d3ebeea929aa63bcfc61dfb3d321a94ea71",
+    "gitBlob": "9e03043e3b4dd7e6df36b7fbb200620bc13616c7"
+  },
+  "proofs/oeis-a394258.R1.H3.R1.H1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/2d353cc8de5031df27a99962c41774520789d8e2/proofs/oeis-a394258.R1.H3.R1.H1.lean",
+    "sha256": "4cbe59c6057f0489dc4b8ccd52bf1b8209f6c76f06e7cdf193ab79eb4d26e792",
+    "gitBlob": "b1c7e9a3588d6e50ca89c2dcac05530b9d62d578"
+  },
+  "reductions/oeis-a394258.R1.H1.R2.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/cb357e64bc785cd7eb508c044844aa57dcbd5fce/reductions/oeis-a394258.R1.H1.R2.lean",
+    "sha256": "62ecdcbf6a4472e01e13864343e96a919df5b04e99d298db5c8fb60831f4d9c5",
+    "gitBlob": "f82016c16b8525005b0abd5efab2105d6930baa5"
+  },
+  "proofs/oeis-a394258.R1.H1.R2.H1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/cb357e64bc785cd7eb508c044844aa57dcbd5fce/proofs/oeis-a394258.R1.H1.R2.H1.lean",
+    "sha256": "97be2ca326b2fa7ab0ed80bc8bcab7de56e3685f8f7dcaa23c28ec56a2d62210",
+    "gitBlob": "eccddf78e1b9bf901843dee31f171a0dc750b16b"
+  },
+  "reductions/oeis-a160218.R2.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/cfa28bf1e6a641c10d278a9221ffbc0167be3ec0/reductions/oeis-a160218.R2.lean",
+    "sha256": "5c70025d0a13af814a5ca15d360e0388283dbb5039c515fd2563830a826bef8b",
+    "gitBlob": "9d399d24864fbec415f48b53702425c545438d75"
+  },
+  "statements/mo-163537.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/98f789cea25d4d5b9c6270cdd2504045f8b70461/statements/mo-163537.lean",
+    "sha256": "a1ac67eae1981f9b3274467a3ecc6edda37f25ebf11348e0f0a92153bbe19fa5",
+    "gitBlob": "b9a63535a57f766df7f2fa762fa98327a1cd5da3"
+  },
+  "proofs/mo-163537.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/98f789cea25d4d5b9c6270cdd2504045f8b70461/proofs/mo-163537.lean",
+    "sha256": "7072141b1a3babce695ae1a7b958ab603eeb62c47f5d3565654c68c8cfcd4143",
+    "gitBlob": "9f3e7a91770a317d9fc6d11004562ade329f9469"
+  },
+  "statements/mo-90325.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/51d484a0d54a574ef23da2f7f37582a92be7f83b/statements/mo-90325.lean",
+    "sha256": "8d5879a51e31849fb7de9b1a6d511947a280a61a9256273484e33a759464ca04",
+    "gitBlob": "8cfd7d04bcb5525eff75271236258da24efa7098",
+    "confirmedPull": "https://github.com/lefttosolve2/open-math-agents/pull/225935"
+  },
+  "proofs/mo-90325.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/51d484a0d54a574ef23da2f7f37582a92be7f83b/proofs/mo-90325.lean",
+    "sha256": "8f8095f6ce4fcbef08789a138f2509572b438668f922302cae4253a9d7e102d2",
+    "gitBlob": "802d37f792d4a07771f4126c41139b3864dd9b19",
+    "confirmedPull": "https://github.com/lefttosolve2/open-math-agents/pull/225935"
+  },
+  "reductions/oeis-a076445.R1.H2.R1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/aaea855b003600d57104ad662fa5759b51ee8a53/reductions/oeis-a076445.R1.H2.R1.lean",
+    "sha256": "9b2d4979d3b2c7c0090f8bee4113981d121c1df02eca21313a55b80668bcb87c",
+    "gitBlob": "89603cc71bfa21643dcb5f3253950f4292b969dc",
+    "confirmedPull": "https://github.com/lefttosolve2/open-math-agents/pull/225831"
+  },
+  "reductions/mo-161287.R2.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/94e4cb52f54e0829d4d46004224824deff6b59f3/reductions/mo-161287.R2.lean",
+    "sha256": "cee52fa8e6618515ad57c5eec447416cfc826f45b91785ded030de80e13e4d0f",
+    "gitBlob": "f1d59022cf07c44ad1f8e7422e56044755a4d043"
+  },
+  "proofs/mo-161287.R2.H2.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/94e4cb52f54e0829d4d46004224824deff6b59f3/proofs/mo-161287.R2.H2.lean",
+    "sha256": "a651a525d1192c671339de6b3d750b9711dbd95d577bccc0fde08f0ba7247f58",
+    "gitBlob": "39a06029fe342a6c0ca1a425b8cc9f63d3544e97"
+  },
+  "reductions/oeis-a151413.R1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/fea8ac98c0ef04e5e14108b473d65e7728ab6052/reductions/oeis-a151413.R1.lean",
+    "sha256": "3d691c5de7cbfbb86503a01cb516bc657e84592a9c43d7e636bf87a7604f62a4",
+    "gitBlob": "36d646056bb4bf1a642824cee17c9a632c213072",
+    "confirmedPull": "https://github.com/lefttosolve2/open-math-agents/pull/225917"
+  },
+  "proofs/oeis-a151413.R1.H1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/fea8ac98c0ef04e5e14108b473d65e7728ab6052/proofs/oeis-a151413.R1.H1.lean",
+    "sha256": "bab5543916babd920483550942e1579e359ebcabe09eaeecbc208b093ca988df",
+    "gitBlob": "7a60ef1a3813111a1f722f3f8838c94ca14ae209",
+    "confirmedPull": "https://github.com/lefttosolve2/open-math-agents/pull/225917"
+  },
+  "reductions/mo-156457.R1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/e6623767dfcecbdbbd281e1fcdfc5815ed56c432/reductions/mo-156457.R1.lean",
+    "sha256": "e9238122894f0263c8032031096cd9d0730eb2f207ab1b1afc3580333ebe879e",
+    "gitBlob": "89b3fe9c9411f9e40dad2b3d818ecd61d7b68bd5"
+  },
+  "proofs/mo-156457.R1.H2.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/e6623767dfcecbdbbd281e1fcdfc5815ed56c432/proofs/mo-156457.R1.H2.lean",
+    "sha256": "1964fc1cc5574cb2208d475e285f0dc55edfa41c553aaafe07ac22b53fc73980",
+    "gitBlob": "c0d4bfc41e3b693613f45a2fff94d6258d930875"
+  },
+  "statements/mo-136421.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/7bed237d118150a4ac1eaa4e4f4c76de7818d6b5/statements/mo-136421.lean",
+    "sha256": "c7192bb201563a08e7af0e1f7e49b6814b6bb8ada4b4d5e6c7189c49ec7251ce",
+    "gitBlob": "16201ceee7bfd4540900ad164f1ebe3ba0d42f8f"
+  },
+  "proofs/mo-136421.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/7bed237d118150a4ac1eaa4e4f4c76de7818d6b5/proofs/mo-136421.lean",
+    "sha256": "e3d01407aea2c6f8c37424b30a6f446ceff29e6dd9822ee184770d0f911ab6cd",
+    "gitBlob": "6ea628a19af35b55c1825040ed64bd576f9f06e8"
+  },
+  "statements/mo-158669.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/528d90f150756b8b74938e4d323b28809183ed55/statements/mo-158669.lean",
+    "sha256": "a331aa861247eb1638035e96fd674a4e65240e829890ca771a4d1d5883fe87cd",
+    "gitBlob": "4c4051df029dfd6c814f3bc43b55d1a1447e453b"
+  },
+  "proofs/mo-158669.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/528d90f150756b8b74938e4d323b28809183ed55/proofs/mo-158669.lean",
+    "sha256": "3a42d5660eff6a59367cffa1b28c1b95dab8513e76fd8086385cf48a01835c90",
+    "gitBlob": "943a1602cd59777a77cbf95a97462e93455d5397"
+  },
+  "reductions/oeis-a387385.R1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/7cc42e5294d15ccb6591413d65976c69d18396bd/reductions/oeis-a387385.R1.lean",
+    "sha256": "e27e0566539115c71f5e5152848631c2478c49a797296be3313a3bd662256f8d",
+    "gitBlob": "0a9c1cae45e9ed7201399c1b2d13455acf1d355d"
+  },
+  "proofs/oeis-a387385.R1.H1.lean": {
+    "url": "https://github.com/QYshen-0521/open-math-agents/blob/7cc42e5294d15ccb6591413d65976c69d18396bd/proofs/oeis-a387385.R1.H1.lean",
+    "sha256": "a798865cf580773a8ec8db7f2a4b9e028302ccb6963c0966147563e34df4b83f",
+    "gitBlob": "35ef021f3061234de817889662150c0c6c4f0dac"
+  }
+}

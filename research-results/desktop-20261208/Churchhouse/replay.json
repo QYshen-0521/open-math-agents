@@ -1,0 +1,23 @@
+{
+  "sha256": "e3250585fedb4a33d278475c1d0023cf61ca2a43882abe6e3a9fd7162b931fae",
+  "dependencies": {
+    "statements/oeis-a129011.lean": "501b5e8ab9fb42c9b70a410279bc102477c8c6c1272bae038c4b9feffe1150fa"
+  },
+  "runs": [
+    {
+      "stage": "S_oeis_a129011",
+      "seconds": 2.48,
+      "log": "OMAStatements/S_oeis_a129011.lean:25:8: warning: declaration uses `sorry`\nseconds=2.47 rss_kib=6640908 exit=0\n"
+    },
+    {
+      "stage": "Verified",
+      "seconds": 214.85,
+      "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\nseconds=214.83 rss_kib=9628880 exit=0\n"
+    },
+    {
+      "stage": "LeanChecker",
+      "seconds": 198.44,
+      "log": "replaying Verified\nseconds=198.41 rss_kib=11413376 exit=0\n"
+    }
+  ]
+}
