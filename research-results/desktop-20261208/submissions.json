@@ -1,0 +1,8 @@
+{
+  "reductions/oeis-a076445.R1.H2.R1.lean": "https://github.com/lefttosolve2/open-math-agents/pull/225831",
+  "reductions/oeis-a241927.R2.lean": "https://github.com/lefttosolve2/open-math-agents/pull/225854",
+  "reductions/oeis-a151413.R1.lean": "https://github.com/lefttosolve2/open-math-agents/pull/225917",
+  "proofs/oeis-a151413.R1.H1.lean": "https://github.com/lefttosolve2/open-math-agents/pull/225917",
+  "statements/mo-90325.lean": "https://github.com/lefttosolve2/open-math-agents/pull/225935",
+  "proofs/mo-90325.lean": "https://github.com/lefttosolve2/open-math-agents/pull/225935"
+}

@@ -1,0 +1,9 @@
+OMAStatements/S_oeis_a395533.lean:52:8: warning: declaration uses `sorry`
+'SigmaRuns.row_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRuns.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRuns.witness13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaRuns.witness14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaSieve.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sigma
+replaying SieveCore
+replaying Sieve

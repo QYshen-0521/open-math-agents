@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/203997",
+  "state": "open",
+  "forkFile": "https://github.com/QYshen-0521/open-math-agents/blob/dd0ba2ad97b6afa409c80e5588ff15d78639e3f1/proofs/mo-306699.lean",
+  "upstreamHead": "e5cdc9a16abf86e6f485d8c74c2a3c5a6d57edc5",
+  "forkHead": "dd0ba2ad97b6afa409c80e5588ff15d78639e3f1",
+  "inUpstreamPR": false,
+  "descriptionHasProofLink": true,
+  "checkedAt": "2026-12-08T02:56:28.463114+00:00",
+  "file": "proofs/mo-306699.lean"
+}

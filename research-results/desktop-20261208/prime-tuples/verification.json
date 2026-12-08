@@ -1,0 +1,13 @@
+{
+  "proof_sha256": "2674bb76137d64f1efee935402ac1f6cd8d8ff22f0bc483f58cb71c1602bdc30",
+  "statements": {
+    "S_oeis_a354499.lean": "cc872e6898fb42777712534c376741c3c7aa475499feec010f58c53ccad162ff",
+    "S_oeis_a387385.lean": "c3f2c728c4e498589f959e3f3fae722244a540cbff3d1dd4e7d69855e8144201"
+  },
+  "report": [
+    "'TupleCompatibility.unbounded_runs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TupleCompatibility.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "5.53,6808548"
+  ],
+  "main": "923f42076d6c6cbc3a195f001428295db180dc39"
+}
